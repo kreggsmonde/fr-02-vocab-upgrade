@@ -395,6 +395,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.35,
     "video_file": "podcast_ep44_20261129_083534.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 45,
+    "topic": "Dire 'Je veux' sans jamais paraître exigeant : L'art de formuler ses désirs avec élégance et persuasion",
+    "date": "2026-11-30T10:00:57.878187",
+    "duration_sec": 1349.95,
+    "duration_min": 22.5,
+    "video_file": "podcast_ep45_20261130_094401.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
