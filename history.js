@@ -404,6 +404,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.5,
     "video_file": "podcast_ep45_20261130_094401.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "Exit le 'Je ne sais pas' : Naviguer dans l'Incertitude avec panache et style",
+    "date": "2026-12-01T17:34:45.004832",
+    "duration_sec": 1344.58,
+    "duration_min": 22.41,
+    "video_file": "podcast_ep46_20261201_172109.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
