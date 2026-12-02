@@ -412,5 +412,14 @@
     "duration_min": 22.41,
     "video_file": "podcast_ep46_20261201_172109.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 47,
+    "topic": "Au-delà de 'C'est dommage' : Gérer les Déceptions avec Sagesse et Bon Sens",
+    "date": "2026-12-02T22:53:17.988594",
+    "duration_sec": 1223.93,
+    "duration_min": 20.4,
+    "video_file": "podcast_ep47_20261202_223755.mp4",
+    "platform": "None"
   }
 ]
