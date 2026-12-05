@@ -430,5 +430,14 @@
     "duration_min": 24.02,
     "video_file": "podcast_ep48_20261204_015606.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "De 'C'est nul' à 'C'est une pépite' : Affiner ses critiques avec élégance",
+    "date": "2026-12-05T09:11:18.851469",
+    "duration_sec": 1200.89,
+    "duration_min": 20.01,
+    "video_file": "podcast_ep49_20261205_085646.mp4",
+    "platform": "None"
   }
 ]
