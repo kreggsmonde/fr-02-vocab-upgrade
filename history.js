@@ -440,6 +440,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.01,
     "video_file": "podcast_ep49_20261205_085646.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "« C'est pas mon truc » : Dire NON avec classe et préserver son énergie",
+    "date": "2026-12-06T08:59:11.975284",
+    "duration_sec": 1357.58,
+    "duration_min": 22.63,
+    "video_file": "podcast_ep50_20261206_084229.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
