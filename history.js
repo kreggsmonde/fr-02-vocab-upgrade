@@ -449,6 +449,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.63,
     "video_file": "podcast_ep50_20261206_084229.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 51,
+    "topic": "« J'ai la flemme » : Dompter la paresse avec panache et expressions modernes",
+    "date": "2026-12-07T09:59:23.046625",
+    "duration_sec": 1173.82,
+    "duration_min": 19.56,
+    "video_file": "podcast_ep51_20261207_094143.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
