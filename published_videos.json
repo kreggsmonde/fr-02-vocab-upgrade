@@ -457,5 +457,14 @@
     "duration_min": 19.56,
     "video_file": "podcast_ep51_20261207_094143.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "« J'ai pas le temps » : Réinventer son emploi du temps avec vivacité et aisance",
+    "date": "2026-12-08T12:08:03.376610",
+    "duration_sec": 1307.62,
+    "duration_min": 21.79,
+    "video_file": "podcast_ep52_20261208_114746.mp4",
+    "platform": "YouTube"
   }
 ]
