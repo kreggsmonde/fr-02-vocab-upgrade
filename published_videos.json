@@ -466,5 +466,14 @@
     "duration_min": 21.79,
     "video_file": "podcast_ep52_20261208_114746.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 53,
+    "topic": "Dire 'Je suis fatigué' sans sonner comme un zombie : Le lexique des vrais guerriers du quotidien",
+    "date": "2026-12-09T12:51:05.720397",
+    "duration_sec": 1233.53,
+    "duration_min": 20.56,
+    "video_file": "podcast_ep53_20261209_123558.mp4",
+    "platform": "None"
   }
 ]
