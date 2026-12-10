@@ -475,5 +475,14 @@
     "duration_min": 20.56,
     "video_file": "podcast_ep53_20261209_123558.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 54,
+    "topic": "Exit le 'Je suis surpris(e)' : Exprimez l'étonnement avec la vivacité d'un vrai Parisien",
+    "date": "2026-12-10T15:35:12.247533",
+    "duration_sec": 1333.01,
+    "duration_min": 22.22,
+    "video_file": "podcast_ep54_20261210_151442.mp4",
+    "platform": "YouTube"
   }
 ]
