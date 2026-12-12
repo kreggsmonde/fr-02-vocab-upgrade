@@ -493,5 +493,14 @@
     "duration_min": 21.63,
     "video_file": "podcast_ep55_20261211_161655.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "Au-delà de 'C'est facile' : Décrire la simplicité avec la finesse d'un natif",
+    "date": "2026-12-12T15:43:08.111835",
+    "duration_sec": 1262.62,
+    "duration_min": 21.04,
+    "video_file": "podcast_ep56_20261212_153123.mp4",
+    "platform": "None"
   }
 ]
