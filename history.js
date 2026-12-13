@@ -503,6 +503,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.04,
     "video_file": "podcast_ep56_20261212_153123.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "« Je réfléchis » : Décrypter le silence et affirmer ses pensées avec panache",
+    "date": "2026-12-13T14:40:39.594561",
+    "duration_sec": 1294.85,
+    "duration_min": 21.58,
+    "video_file": "podcast_ep57_20261213_142038.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
