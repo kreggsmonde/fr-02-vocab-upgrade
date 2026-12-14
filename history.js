@@ -512,6 +512,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.58,
     "video_file": "podcast_ep57_20261213_142038.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 58,
+    "topic": "« C'est le coup de foudre » : Exprimer la passion instantanée au-delà des clichés romantiques",
+    "date": "2026-12-14T15:50:45.570094",
+    "duration_sec": 1290.19,
+    "duration_min": 21.5,
+    "video_file": "podcast_ep58_20261214_153011.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
