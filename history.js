@@ -521,6 +521,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.5,
     "video_file": "podcast_ep58_20261214_153011.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "« J'ai la dalle » : Manger avec style, bien au-delà du simple « J'ai faim »",
+    "date": "2026-12-15T20:24:03.373641",
+    "duration_sec": 1308.12,
+    "duration_min": 21.8,
+    "video_file": "podcast_ep59_20261215_201029.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
