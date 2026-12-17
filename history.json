@@ -538,5 +538,14 @@
     "duration_min": 21.15,
     "video_file": "podcast_ep60_20261216_121308.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "« Je m'en fiche » : L'art subtil de l'indifférence maîtrisée en français",
+    "date": "2026-12-17T07:19:10.108366",
+    "duration_sec": 1274.26,
+    "duration_min": 21.24,
+    "video_file": "podcast_ep61_20261217_070324.mp4",
+    "platform": "YouTube"
   }
 ]
