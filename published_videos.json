@@ -547,5 +547,14 @@
     "duration_min": 21.24,
     "video_file": "podcast_ep61_20261217_070324.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 62,
+    "topic": "« Je suis crevé(e) » : Dire adieu à la fatigue banale et résonner avec énergie !",
+    "date": "2026-12-18T06:42:03.237647",
+    "duration_sec": 1216.65,
+    "duration_min": 20.28,
+    "video_file": "podcast_ep62_20261218_062657.mp4",
+    "platform": "None"
   }
 ]
