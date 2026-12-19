@@ -556,5 +556,14 @@
     "duration_min": 20.28,
     "video_file": "podcast_ep62_20261218_062657.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "« Je suis partant(e) » : L'enthousiasme contagieux au-delà du simple accord",
+    "date": "2026-12-19T06:19:19.621593",
+    "duration_sec": 1251.96,
+    "duration_min": 20.87,
+    "video_file": "podcast_ep63_20261219_060409.mp4",
+    "platform": "None"
   }
 ]
