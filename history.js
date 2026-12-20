@@ -566,6 +566,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.87,
     "video_file": "podcast_ep63_20261219_060409.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "Modern Social Media Obsessions",
+    "date": "2026-12-20T06:17:16.206587",
+    "duration_sec": 1445.35,
+    "duration_min": 24.09,
+    "video_file": "podcast_ep64_20261220_060252.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
