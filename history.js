@@ -584,6 +584,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.14,
     "video_file": "podcast_ep65_20261221_070508.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "« C'est la galère » : Transformer les Contretemps en Victoires avec Panache",
+    "date": "2026-12-22T07:46:03.986052",
+    "duration_sec": 1177.82,
+    "duration_min": 19.63,
+    "video_file": "podcast_ep66_20261222_072812.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
