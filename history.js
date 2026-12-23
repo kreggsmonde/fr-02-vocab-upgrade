@@ -593,6 +593,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.63,
     "video_file": "podcast_ep66_20261222_072812.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 67,
+    "topic": "« Je suis à la bourre » : Dompter le temps qui file avec le flow des vrais Parisiens",
+    "date": "2026-12-23T07:21:10.893964",
+    "duration_sec": 1354.68,
+    "duration_min": 22.58,
+    "video_file": "podcast_ep67_20261223_070217.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
