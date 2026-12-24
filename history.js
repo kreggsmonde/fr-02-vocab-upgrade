@@ -602,6 +602,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.58,
     "video_file": "podcast_ep67_20261223_070217.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 68,
+    "topic": "Exit le 'Bref' ! Dynamiser son discours avec des connecteurs modernes",
+    "date": "2026-12-24T07:32:55.214488",
+    "duration_sec": 1319.26,
+    "duration_min": 21.99,
+    "video_file": "podcast_ep68_20261224_071642.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
