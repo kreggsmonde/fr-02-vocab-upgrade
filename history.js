@@ -611,6 +611,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.99,
     "video_file": "podcast_ep68_20261224_071642.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 69,
+    "topic": "« C'est mort » vs. « C'est plié » : Naviguer les Annulations avec le Chic Français",
+    "date": "2026-12-25T07:50:59.682328",
+    "duration_sec": 1280.38,
+    "duration_min": 21.34,
+    "video_file": "podcast_ep69_20261225_073434.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
