@@ -620,6 +620,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.34,
     "video_file": "podcast_ep69_20261225_073434.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "« Ça me saoule » : Éviter la lassitude, exprimer son exaspération avec panache",
+    "date": "2026-12-26T07:24:03.336960",
+    "duration_sec": 1273.58,
+    "duration_min": 21.23,
+    "video_file": "podcast_ep70_20261226_070817.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
