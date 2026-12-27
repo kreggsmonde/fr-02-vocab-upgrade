@@ -629,6 +629,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.23,
     "video_file": "podcast_ep70_20261226_070817.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 71,
+    "topic": "« J'en peux plus ! » : Le vocabulaire de l'épuisement qui sonne vrai (et pas creux)",
+    "date": "2026-12-27T07:11:49.648648",
+    "duration_sec": 1283.88,
+    "duration_min": 21.4,
+    "video_file": "podcast_ep71_20261227_065950.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
