@@ -637,5 +637,14 @@
     "duration_min": 21.4,
     "video_file": "podcast_ep71_20261227_065950.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 72,
+    "topic": "Dire 'J'aime pas' sans paraître désagréable : L'art de la critique constructive et du refus poli",
+    "date": "2026-12-28T08:13:07.200250",
+    "duration_sec": 1337.04,
+    "duration_min": 22.28,
+    "video_file": "podcast_ep72_20261228_075634.mp4",
+    "platform": "None"
   }
 ]
