@@ -647,6 +647,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.28,
     "video_file": "podcast_ep72_20261228_075634.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 73,
+    "topic": "« C’est la dèche » : Naviguer les fins de mois difficiles avec style et astuce",
+    "date": "2026-12-29T08:21:58.879253",
+    "duration_sec": 1178.73,
+    "duration_min": 19.65,
+    "video_file": "podcast_ep73_20261229_080353.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
