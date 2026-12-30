@@ -655,5 +655,14 @@
     "duration_min": 19.65,
     "video_file": "podcast_ep73_20261229_080353.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 74,
+    "topic": "De 'J'adore' à 'Je kiffe' : Exprimer son enthousiasme au-delà des évidences",
+    "date": "2026-12-30T08:05:57.698050",
+    "duration_sec": 1200.43,
+    "duration_min": 20.01,
+    "video_file": "podcast_ep74_20261230_074811.mp4",
+    "platform": "None"
   }
 ]
