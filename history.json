@@ -664,5 +664,14 @@
     "duration_min": 20.01,
     "video_file": "podcast_ep74_20261230_074811.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 75,
+    "topic": "« C'est la hess » : Survivre au coup dur avec style et vocabulaire de choc",
+    "date": "2026-12-31T08:08:07.936643",
+    "duration_sec": 1453.58,
+    "duration_min": 24.23,
+    "video_file": "podcast_ep75_20261231_075056.mp4",
+    "platform": "YouTube"
   }
 ]
