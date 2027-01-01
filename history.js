@@ -674,6 +674,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.23,
     "video_file": "podcast_ep75_20261231_075056.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 76,
+    "topic": "« J'y vais » en mode express : L'art de partir avec panache et sans chichis",
+    "date": "2027-01-01T08:15:49.516368",
+    "duration_sec": 1365.02,
+    "duration_min": 22.75,
+    "video_file": "podcast_ep76_20270101_080051.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
