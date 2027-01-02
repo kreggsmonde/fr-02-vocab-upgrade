@@ -683,6 +683,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.75,
     "video_file": "podcast_ep76_20270101_080051.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "« J'ai le seum » : Dompter la frustration et exprimer son agacement avec la classe des vrais Parisiens",
+    "date": "2027-01-02T07:55:08.069217",
+    "duration_sec": 1411.89,
+    "duration_min": 23.53,
+    "video_file": "podcast_ep77_20270102_073941.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
